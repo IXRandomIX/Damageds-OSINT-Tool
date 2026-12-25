@@ -1,0 +1,22 @@
+{
+    "data breaches": [
+        {
+            "name": "Facebook",
+            "date": "2019-05-01",
+            "records": 533000000,
+            "description": "User data exposure including emails and phone numbers"
+        },
+        {
+            "name": "Cambridge Analytica",
+            "date": "2018-03-22",
+            "records": 87000000,
+            "description": "Third-party app data harvesting"
+        },
+        {
+            "name": "LinkedIn",
+            "date": "2021-06-01",
+            "records": 700000000,
+            "description": "Doxing incident with emails, phone numbers, and job titles"
+        }
+    ]
+}
