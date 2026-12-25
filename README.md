@@ -18,8 +18,8 @@ A comprehensive Open Source Intelligence (OSINT) toolkit designed for penetratio
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/kali-osint-tool.git
-   cd kali-osint-tool
+   git clone https://github.com/IXRandomIX/Damageds-OSINT-Tool
+   cd Damageds-OSINT-Tool
 
 2. Install dependencies:
    ```bash
