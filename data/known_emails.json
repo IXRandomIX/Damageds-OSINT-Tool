@@ -1,0 +1,8 @@
+{
+    "known_breached_emails": [
+        "john@example.com",
+        "jane.doe@gmail.com",
+        "admin@company.com"
+    ],
+    "last_updated": "2026-12-20"
+}
