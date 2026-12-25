@@ -1,0 +1,9 @@
+{
+    "api_keys": {
+        "haveibeenpwned": "",
+        "truecaller": "",
+        "ip_api": ""
+    },
+    "default_breaches_file": "data/breaches.json",
+    "known_emails_file": "data/known_emails.json"
+}
